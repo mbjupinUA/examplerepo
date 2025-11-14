@@ -1,0 +1,14 @@
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\bin\Debug\net10.0\examplerepo.exe
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\bin\Debug\net10.0\examplerepo.deps.json
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\bin\Debug\net10.0\examplerepo.runtimeconfig.json
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\bin\Debug\net10.0\examplerepo.dll
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\bin\Debug\net10.0\examplerepo.pdb
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\obj\Debug\net10.0\examplerepo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\obj\Debug\net10.0\examplerepo.AssemblyInfoInputs.cache
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\obj\Debug\net10.0\examplerepo.AssemblyInfo.cs
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\obj\Debug\net10.0\examplerepo.csproj.CoreCompileInputs.cache
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\obj\Debug\net10.0\examplerepo.dll
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\obj\Debug\net10.0\refint\examplerepo.dll
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\obj\Debug\net10.0\examplerepo.pdb
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\obj\Debug\net10.0\examplerepo.genruntimeconfig.cache
+C:\Users\mbjup\OneDrive\Desktop\Projects\Pro\examplerepo\obj\Debug\net10.0\ref\examplerepo.dll
